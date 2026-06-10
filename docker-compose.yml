@@ -1,0 +1,6 @@
+services:
+  student-analytics-api:
+    build: .
+    ports:
+      - "5000:5000"
+    container_name: student-analytics-api
